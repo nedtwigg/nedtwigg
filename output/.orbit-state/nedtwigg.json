@@ -1,14 +1,14 @@
 {
   "version": 1,
   "username": "nedtwigg",
-  "fetchedAt": "2026-12-30T23:42:01.016Z",
+  "fetchedAt": "2026-12-31T11:15:52.892Z",
   "activity": {
-    "commits": 27983,
-    "pullRequests": 2560,
+    "commits": 28010,
+    "pullRequests": 2571,
     "reviews": 298,
     "privateContributions": 0,
     "starsReceived": 17,
     "accountAgeDays": 5144,
-    "currentStreak": 11
+    "currentStreak": 12
   }
 }
